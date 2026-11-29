@@ -36,7 +36,7 @@ return function(c, o)
     Typedef = { fg = c.purple },
 
     Special = { fg = c.aqua },
-    SpecialChar = { fg = c.green },
+    SpecialChar = { fg = c.orange }, -- escapes in Vim syntax files (cSpecial ...), like @string.escape
     Tag = { fg = c.fg },
     Delimiter = { fg = c.fg },
     Debug = { fg = c.red },

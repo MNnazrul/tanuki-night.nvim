@@ -34,7 +34,8 @@ screenshots is a 1px border — map to `WinSeparator`/`LineNr` with no bg change
 | Plain identifiers, fields, method calls, operators (C/Rust), punctuation | fg | everywhere |
 | Comments (`//`, `/* */`, `///`, `//!`, `#`, doc tags `@file`) | comment | all |
 | Rust attributes `#![...]`, `#[derive(...)]` | comment | main.rs |
-| Strings, chars (`'\0'`, `'b'`), escapes `\n`, fmt `{}`, `<header.h>`, `"header.h"` | green | all |
+| Strings, chars (`'b'`), fmt `{}`, `<header.h>`, `"header.h"` | green | all |
+| Escapes (`\n`, `\t`, `\0`, `\x41`) | orange | GitLab Dark's Rouge CSS (`.se`, `$dark-se: #de935f`); the highlight.js file viewer leaves them green |
 | Numbers (`0`, `256`, `0x80`, `1u`) | orange | ascii.c, rs, zig |
 | Control keywords (`if else for while do return break switch case default match in`) | purple | all |
 | Rust/Zig keywords (`use fn let mut const pub struct enum impl try orelse`) | purple | rs, zig |

@@ -23,7 +23,8 @@ return function(c, o)
     ["@string"] = "String",
     ["@string.documentation"] = "String",
     ["@string.regexp"] = { fg = c.green },
-    ["@string.escape"] = { fg = c.green },
+    -- \n \t \x41: GitLab Dark's Rouge rule (.se #de935f); its highlight.js viewer leaves them string-green
+    ["@string.escape"] = { fg = c.orange },
     ["@string.special"] = { fg = c.green },
     ["@string.special.symbol"] = { fg = c.green }, -- ruby :sym
     ["@string.special.path"] = { fg = c.green },

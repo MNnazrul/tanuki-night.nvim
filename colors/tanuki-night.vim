@@ -239,7 +239,7 @@ hi SnacksIndent guifg=#35373a guibg=NONE guisp=NONE gui=NONE ctermfg=237 ctermbg
 hi SnacksIndentScope guifg=#616264 guibg=NONE guisp=NONE gui=NONE ctermfg=241 ctermbg=NONE cterm=NONE
 hi SnacksNormal guifg=#c5c8c6 guibg=#1d1f21 guisp=NONE gui=NONE ctermfg=251 ctermbg=234 cterm=NONE
 hi Special guifg=#8abeb7 guibg=NONE guisp=NONE gui=NONE ctermfg=109 ctermbg=NONE cterm=NONE
-hi SpecialChar guifg=#b5bd68 guibg=NONE guisp=NONE gui=NONE ctermfg=143 ctermbg=NONE cterm=NONE
+hi SpecialChar guifg=#de935f guibg=NONE guisp=NONE gui=NONE ctermfg=173 ctermbg=NONE cterm=NONE
 hi SpecialKey guifg=#45474a guibg=NONE guisp=NONE gui=NONE ctermfg=238 ctermbg=NONE cterm=NONE
 hi SpellBad guifg=NONE guibg=NONE guisp=#cc6666 gui=undercurl ctermfg=NONE ctermbg=NONE cterm=undercurl
 hi SpellCap guifg=NONE guibg=NONE guisp=#f0c674 gui=undercurl ctermfg=NONE ctermbg=NONE cterm=undercurl
